@@ -81,7 +81,7 @@ config_file = /etc/grafana/ldap.toml
 allow_sign_up = true
 ```
   
-**Ne pas oublier de redémarrer les services pour que les changements soient pris en compte. **
+**Ne pas oublier de redémarrer les services pour que les changements soient pris en compte.**
 
 ### P'tit tips
 Afin d'avoir les dn correct du premier coup, il est possible de les copier/coller en tapant la commande suivante dans une fenêtre powershell sur l'AD. 
