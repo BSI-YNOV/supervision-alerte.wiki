@@ -4,7 +4,7 @@ Vous trouverez ici les ressources nécessaires à l'administration et à l'utili
   
 Sommaire:
 
-- Configuration de Zabbix
+- Configuration de Zabbix/Grafana
   - [LDAP](https://github.com/BSI-YNOV/supervision-alerte/wiki/LDAP)
   - [VMWARE](https://github.com/BSI-YNOV/supervision-alerte/wiki/Vmware)
-- Configuration de Grafana
+- Utilisation de Zabbix/Grafana
